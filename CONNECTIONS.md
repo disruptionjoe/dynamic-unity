@@ -216,6 +216,15 @@ not infer record selection from causal admissibility, treat covariance and
 no-signalling as one property, or claim that either framework derives the
 low-amplitude cutoff.
 
+`HC-DU-231` imports GU Formalization K158--K159 only as a source-graded
+mathematical positive control. A nonunitary chart preserves response spectra
+through the generalized pencil carrying its induced Gram ruler, not through
+the transformed response alone; and a weak-carrier limit need not exist on
+the form or operator domain. Sibling work may reuse the requirement that
+response, pairing, and admissible domain travel together. It may not promote
+GU's supplied point-Fock control into physical selection, a record interface,
+Born probabilities, or empirical excess.
+
 ## GU theory-payload receiver
 
 The versioned receiver at

@@ -5944,3 +5944,22 @@ The artifact is
 steering, provenance-factorization, and no-click controls. It does not prove a
 universal no-go against nonlinear quantum theories, simulate a detector,
 establish a Born-rule anomaly, or authorize hardware.
+
+## HC-DU-231 chart, pairing, and domain sufficiency
+
+`du_chart_pairing_domain_sufficiency_probe.py` uses exact rational arithmetic
+to verify that a nonunitary chart preserves the response spectrum through the
+matched generalized pencil, while dropping the induced Gram changes the
+ordinary characteristic polynomial. It also verifies the sharp power-law
+criterion behind GU K159's half-order fractional-domain boundary.
+
+Run:
+
+```bash
+python3 tests/du_chart_pairing_domain_sufficiency_probe.py
+```
+
+The probe reports `13/13`. Passing establishes only the finite
+chart/pairing identities and the asymptotic domain criterion. It establishes
+no GU physical/source selection, record interface, Born rule, prediction,
+novelty, or paper readiness.

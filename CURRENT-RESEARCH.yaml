@@ -1,14 +1,13 @@
 current_research_contract_version: '1.2'
 schema_ref: CURRENT-RESEARCH.schema.json
-state_revision: 180
-as_of: '2026-09-03'
-authority: Joe direct chat through 2026-09-03 and governed receipts. The latest
-  result audits the causal nonlinear escape left by the affine/steering gate.
-  Existing frameworks prove the escape class is nonempty, but complete nonlinear
-  dynamics or a no-signalling update does not select a measurement interface,
-  material archive, provenance, or access relation. Neither audited framework
-  derives the retired cutoff, and causality, covariance, foliation independence,
-  and no-signalling remain distinct obligations. No scientific successor is ready.
+state_revision: 181
+as_of: '2026-09-08'
+authority: >-
+  Joe direct chat through 2026-09-08 and governed receipts. The latest
+  result admits GU K158--K159 as an exact positive control for a stricter handoff:
+  nonunitary response transfer requires the matched Gram ruler, and weak-carrier
+  convergence does not supply form- or graph-domain transfer. The GU construction
+  remains supplied and selects no physical record interface. No successor is ready.
 scope: Sole mutable authority for Dynamic Unity research priority, work in progress,
   execution status, next actions, stop/reopen rules, and typed cross-repository dependencies.
 non_authorities:
@@ -78,16 +77,13 @@ current_decision:
   executable_action_id: null
   prepared_publication_program_id: null
   selected_successor_id: null
-  decision_note: HC-DU-230 confirms that causal nonlinear and generalized-update
-    theories can leave HC-DU-229's state-only class. Kaplan--Rajendran buy a
-    full-state/history-dependent field law and composition rule but supply the
-    observable, apparatus, interaction, and pointer family. Fiorentino--Weigert
-    hold observables and Born probabilities fixed while several no-signalling
-    update rules remain possible. Completing dynamics or update therefore does
-    not select a physical record interface. Neither source derives PRED-DU-006;
-    its complete-process reopener remains unmet. Reopen only with a source-owned
-    package that also selects the apparatus/provenance/access semantics and passes
-    local-contrast, zero-spacelike-contrast, and no-refit gates. Remain no-ready.
+  decision_note: >-
+    HC-DU-231 proves that a nonunitary response handoff is incomplete
+    without its matched Gram ruler and that Hilbert-space convergence need not
+    reach the form or graph domain. This sharpens the complete-packet requirement,
+    but GU K158--K159 supplies rather than selects its carrier, chart, domain,
+    couplings, state, and observable. HC-DU-230's source-owned process, apparatus,
+    provenance, archive, access, and no-refit reopener remains unmet. Remain no-ready.
 programs:
 - id: CCR-MINIMAL-PHYSICAL-ANTECEDENT-TO-FINITE-REMAINDER
   kind: flagship
@@ -156,6 +152,8 @@ programs:
     evidence_ref: explorations/low-amplitude-cutoff-affine-or-provenance-mixture-composition-and-steering-boundary-2026-09-03.md
   - id: HC-DU-230
     evidence_ref: explorations/causal-nonlinear-complete-process-law-measurement-interface-and-record-selection-boundary-2026-09-03.md
+  - id: HC-DU-231
+    evidence_ref: explorations/chart-relative-response-generalized-pencil-ruler-and-domain-handoff-boundary-2026-09-08.md
   remaining_obligations:
   - Reopen the conditional physical path only with an implementation-complete
     precommitted handoff containing the admitted attempt census, record lineage,
@@ -188,6 +186,8 @@ programs:
     a genuine class exit, but they still supply rather than select the observable,
     apparatus, update premises, pointer family, archive, provenance, and access
     semantics, and neither derives the cutoff.
+    HC-DU-231 proves that a response transfer must also carry its matched pairing
+    and admissible domain; GU's exact control supplies but does not select them.
     The remaining burden is a complete causal process law, a natural value-selecting or
     process-record transducer and the complete provenance/access/consumer semantics
     demanded by the target—not another synthetic support theorem.
@@ -255,7 +255,7 @@ programs:
   - CH-FORMAL
   target: Parked after apparatus, stochastic-selector, and prepared-instrument
     selection tests.
-  current_grade: HC-DU-137--152/156/217/219--220/227--228/230 bank Grade-4 interface/apparatus
+  current_grade: HC-DU-137--152/156/217/219--220/227--228/230--231 bank Grade-4 interface/apparatus
     selection boundaries, the stochastic-selector correction, the conditional-
     prepared versus autonomous-interface distinction, and the autonomous stable-
     handoff parity/anchor boundary.
@@ -275,6 +275,8 @@ programs:
     evidence_ref: explorations/first-droplet-microstate-actualization-trilemma-and-low-amplitude-affinity-gate-2026-09-02.md
   - id: HC-DU-230
     evidence_ref: explorations/causal-nonlinear-complete-process-law-measurement-interface-and-record-selection-boundary-2026-09-03.md
+  - id: HC-DU-231
+    evidence_ref: explorations/chart-relative-response-generalized-pencil-ruler-and-domain-handoff-boundary-2026-09-08.md
   remaining_obligations: []
   typed_dependencies:
   - type: tests
@@ -648,6 +650,8 @@ programs:
     evidence_ref: explorations/low-amplitude-cutoff-affine-or-provenance-mixture-composition-and-steering-boundary-2026-09-03.md
   - id: HC-DU-230
     evidence_ref: explorations/causal-nonlinear-complete-process-law-measurement-interface-and-record-selection-boundary-2026-09-03.md
+  - id: HC-DU-231
+    evidence_ref: explorations/chart-relative-response-generalized-pencil-ruler-and-domain-handoff-boundary-2026-09-08.md
   remaining_obligations:
   - Reopen only with a source-pinned action that physically realizes same-fibre
     return or same-bundle route semantics, derives/selects an inter-system
@@ -739,6 +743,9 @@ programs:
     target_type: result
   - type: extracts_from
     target: HC-DU-230
+    target_type: result
+  - type: extracts_from
+    target: HC-DU-231
     target_type: result
   - type: external_dependency
     target: GU-K77-SOURCE-ACTION-LUMINOUS-POLARIZATION
@@ -847,10 +854,12 @@ successor_selection:
     convex affinity and therefore remains only a conditional prediction seam;
     and HC-DU-229 retires that state-only seam because density-level response
     conflicts with ordinary mixing while branchwise response fails the remote-
-    steering/no-signalling gate; and HC-DU-230 shows that existing causal nonlinear
+    steering/no-signalling gate; HC-DU-230 shows that existing causal nonlinear
     and generalized-update class exits still supply the measurement and record
-    interface and do not derive the cutoff. Only a source-owned complete process
-    plus selected apparatus/provenance/access semantics can reopen it.
+    interface and do not derive the cutoff; and HC-DU-231 proves that nonunitary
+    response transfer also requires its matched pairing and admissible domain,
+    while the current GU control selects neither. Only a source-owned complete
+    process plus selected apparatus/provenance/access semantics can reopen it.
     Require a physical value-selecting or process-record handoff from a natural
     response, a selected bundle/path or inter-system
     intertwiner, a materially complete no-section result, or a finite

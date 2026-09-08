@@ -3,7 +3,7 @@ title: "Dynamic Unity concept register — hold a CONCEPT + its invariant + a FA
 status: active_research
 doc_type: register
 created: 2026-07-22
-revised: 2026-09-01
+revised: 2026-09-08
 note: "Frontier ideas arrive as a CONCEPT before a crisp formalization, and several formalizations may be valid. Testing ONE and killing it must NOT kill the concept — the failure may be of the articulation, not the idea. This register captures each concept + its INVARIANT + a FAMILY of candidate formalizations BEFORE testing any of them, so we test the SET and a 'no' is local. Extends 'a kill gets a defense attorney' and 'falsification vs prioritization' to the concept level."
 ---
 
@@ -8769,3 +8769,24 @@ provenance, and access, while predicting the local contrast and zero spacelike
 contrast without refit. No paper, hardware action, local model, or successor is
 earned. See
 `causal-nonlinear-complete-process-law-measurement-interface-and-record-selection-boundary-2026-09-03.md`.
+
+### 2026-09-08 chart-relative response, ruler, and domain handoff
+
+`HC-DU-231` makes the ruler clause of common-view closure exact. For a
+nonunitary chart `U`, the pulled response `R=U^(-*)HU^(-1)` preserves the
+original spectrum only through the matched generalized pencil
+`R-zU^(-*)U^(-1)`. Dropping the Gram ruler changes even a two-dimensional
+exact spectrum. GU K159 supplies the topology counterpart: a point boundary
+may lie in a weak or fractional carrier while missing both the form and
+operator domains.
+
+Keep the refined packet typed:
+
+```text
+response + pairing/ruler + admissible domain + equivalence + consumer action
+```
+
+The entries jointly establish faithful transfer when their conditions hold;
+they do not thereby select themselves, form a material record, or derive Born
+probabilities. GU's supplied positive control does not reopen the North Star.
+See `chart-relative-response-generalized-pencil-ruler-and-domain-handoff-boundary-2026-09-08.md`.
