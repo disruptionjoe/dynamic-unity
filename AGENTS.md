@@ -210,10 +210,17 @@ If this is ambiguous, repair orientation before scientific work.
 
 ## Repository operations
 
-This repo is `unregistered_manual_pending_owner_decision` in CapacityOS.
-Scheduled fleet selection is not authorized. Runtime mailboxes are proposal
-transport only and create no registration, relationship, grant, trigger, or
-cadence. Joe must explicitly direct any such change.
+This repo has manual, dedicated-pilot routing in CapacityOS; it is not enrolled
+in regular scheduled fleet selection. Joe approved a bounded local-model
+research pilot build, but recurring work requires separate explicit activation
+and an unexpired seven-day lease. Until then, no pilot inference is admitted.
+The pilot may submit exploratory candidates; only normal DU owner review may
+accept research or authorize an already prepared scientific effect. It cannot
+change grades, select a successor, or override `CURRENT-RESEARCH.yaml` by itself.
+Native Lanes remain unchanged. Private queue, prompts, review and adaptation
+machinery stays outside DU. Runtime mailboxes remain proposal transport, not
+activation authority. See `explorations/du-local-research-pilot-2026-09-14.md`
+for the public-safe intake boundary.
 
 Durable artifacts belong in the repository at honest grade. Work cards are
 specifications, not research products. Use absolute paths and explicit-path
